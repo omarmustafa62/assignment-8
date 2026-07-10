@@ -1,0 +1,397 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The UX Review</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Exo:ital,wght@0,100..900;1,100..900&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="./styles/all.min.css">
+    <link rel="stylesheet" href="./styles/bootstrap.min.css">
+    <link rel="stylesheet" href="./styles/main.css">
+    <link rel="stylesheet" href="./styles/media-query/mobile.css">
+</head>
+
+<body data-bs-spy="scroll" data-bs-offset="0" data-bs-smooth-scroll="true" class="scrollspy-example" tabindex="0"
+    data-bs-target="#sections">
+
+    <!-- Start -->
+    <!-- navbar Start -->
+    <nav id="sections" class="navbar navbar-expand-md py-0 z-3">
+        <div class="container-fluid d-flex justify-content-between align-items-center max-w px-4 py-3">
+            <div class="d-flex align-items-center">
+                <div class="nav-icon d-flex justify-content-center align-items-center rounded-circle">
+                    <i class="fa-solid fa-utensils fs-5" style="color: rgb(255, 255, 255);"></i>
+                </div>
+                <div class="d-flex flex-column justify-content-center">
+                    <h2 class="mb-0 fw-bold">What's For Dinner</h2>
+                    <p>Your daily meal inspiration</p>
+                </div>
+            </div>
+            <button class="navbar-toggler border-0 justify-content-end px-0" type="button" data-bs-toggle="collapse"
+                data-bs-target="#nav-main" aria-controls="nav-main" aria-expanded="false"
+                aria-label="Toggle navigation">
+                <i class="fa-solid fa-bars fs-4" style="color: rgb(74, 85, 101);"></i>
+            </button>
+            <div id="nav-main"
+                class="navbar-nav nav py-3 py-md-0 mt-3 mt-md-0 collapse align-items-md-center align-items-start navbar-collapse py-3 py-md-0 justify-content-end simple-list-example-scrollspy">
+                <div class="nav-right d-flex align-items-center gap-2">
+                    <i class="me-1 me-md-3 fa-solid fa-bookmark" style="color: rgb(74, 85, 101);"></i>
+                    <span class="d-md-none">Saved Recipes</span>
+                </div>
+                <div class="nav-right d-flex align-items-center gap-2">
+                    <i class="me-1 me-md-3 nav-item fa-solid fa-clock-rotate-left" style="color: rgb(74, 85, 101);"></i>
+                    <span class="d-md-none">Recent</span>
+                </div>
+                <div class="nav-right d-flex align-items-center gap-2">
+                    <i class="me-1 me-md-4 nav-item fa-solid fa-gear" style="color: rgb(74, 85, 101);"></i>
+                    <span class="d-md-none">Settings</span>
+                </div>
+                <div class="nav-right d-flex align-items-center gap-2">
+                    <img class="nav-item nav-profile rounded-circle" src="./Images/avatar-2.jpg" alt="avatar-2">
+                    <span class="d-md-none">Profile</span>
+                </div>
+            </div>
+
+        </div>
+    </nav>
+    <!-- navbar End -->
+
+    <section class="parent-1">
+        <div id="main" class="content max-w">
+            <div class="container px-0 rounded-4 overflow-y-auto">
+                <div class="row g-0 h-100">
+                    <div class="col-12 col-lg-5">
+                        <div class="position-relative h-100">
+                            <img class="w-100 h-100 object-fit-cover" src="./Images/food-1.png" alt="food-1">
+                            <div
+                                class="reviews bg-light rounded-pill px-3 py-2 position-absolute d-flex gap-2 align-items-center">
+                                <i class="fa-solid fa-star fs-6" style="color: #FDC700;"></i>
+                                <span class="fw-bold text-dark">4.7</span>
+                                <span>(367 reviews)</span>
+                            </div>
+                            <div
+                                class="food-desc p-4 bg-light rounded-4 d-flex gap-3 position-absolute justify-content-between">
+                                <div class="d-flex flex-column align-items-center w-25">
+                                    <i class="fa-solid fa-clock fs-4 mb-1" style="color: #FF6900;"></i>
+                                    <span>Prep Time</span>
+                                    <span>15 min</span>
+                                </div>
+                                <div class="d-flex flex-column align-items-center w-25">
+                                    <i class="fa-solid fa-fire-burner fs-4 mb-1" style="color: #FB2C36;"></i>
+                                    <span>Cook Time</span>
+                                    <span>20 min</span>
+                                </div>
+                                <div class="d-flex flex-column align-items-center w-25">
+                                    <i class="fa-solid fa-users fs-4 mb-1" style="color: #2B7FFF;"></i>
+                                    <span>Serving</span>
+                                    <span>2 people</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-12 col-lg-7 h-100">
+                        <div class="content-baby h-100 overflow-y-auto">
+                            <div class="d-flex justify-content-between mb-4">
+                                <div class="food-head d-flex flex-column">
+                                    <div class="d-flex gap-3">
+                                        <span
+                                            class="rounded-pill d-flex justify-content-center align-items-center">Easy</span>
+                                        <span
+                                            class="rounded-pill d-flex justify-content-center align-items-center">Asian</span>
+                                    </div>
+                                    <h2>Teriyaki Chicken Bowl</h2>
+                                    <p>Sweet and savory chicken over rice with vegetables</p>
+                                </div>
+                                <div class="align-self-center d-flex gap-2">
+                                    <div class="head-icon d-flex justify-content-center align-items-center">
+                                        <i class="fa-solid fa-bookmark" style="color: rgb(245, 73, 0);"></i>
+                                    </div>
+                                    <div class="head-icon d-flex justify-content-center align-items-center">
+                                        <i class="fa-solid fa-share-nodes" style="color: rgb(245, 73, 0);"></i>
+                                    </div>
+                                </div>
+                            </div>
+                            <div
+                                class="warning-sign p-3 d-flex border-start border-4 rounded-3 border-danger align-items-center mb-4">
+                                <i class="fa-solid fa-triangle-exclamation fs-5" style="color: rgb(251, 44, 54);"></i>
+                                <div class="d-flex flex-column">
+                                    <h3>Extended Preparation Time</h3>
+                                    <p>This recipe requires more than 45 minutes to prepare. Plan accordingly!</p>
+                                </div>
+                            </div>
+                            <div class="services-box">
+                                <ul class="services-links nav justify-content-center border-bottom d-flex gap-2 p-3 flex-nowrap"
+                                    id="servicesTab">
+                                    <li class="nav-item w-25">
+                                        <a class="service-nav nav-link pb-1 p-0 d-flex flex-nowrap justify-content-center align-items-center gap-2 active"
+                                            data-bs-toggle="tab" href="#ingredients">
+                                            <i class="fa-solid fa-list-check fs-6"></i>
+                                            <span>Ingredients</span>
+                                        </a>
+                                    </li>
+                                    <li class="nav-item w-25">
+                                        <a class="service-nav nav-link pb-1 p-0 d-flex flex-nowrap justify-content-center align-items-center gap-2"
+                                            data-bs-toggle="tab" href="#instructions">
+                                            <i class="fa-solid fa-book-open fs-6"></i>
+                                            <span>Instructions</span>
+                                        </a>
+                                    </li>
+                                    <li class="nav-item w-25">
+                                        <a class="service-nav nav-link pb-1 p-0 d-flex flex-nowrap justify-content-center align-items-center gap-2"
+                                            data-bs-toggle="tab" href="#nutrition">
+                                            <i class="fa-solid fa-chart-pie fs-6"></i>
+                                            <span>Nutrition</span>
+                                        </a>
+                                    </li>
+                                    <li class="nav-item w-25">
+                                        <a class="service-nav nav-link pb-1 p-0 d-flex flex-nowrap justify-content-center align-items-center gap-2"
+                                            data-bs-toggle="tab" href="#tips">
+                                            <i class="fa-solid fa-lightbulb fs-6"></i>
+                                            <span>Chef'sTips</span>
+                                        </a>
+                                    </li>
+                                </ul>
+                                <div class="tab-content overflow-y-auto overflow-x-hidden">
+                                    <div id="ingredients" class="tab-pane active show">
+                                        <div class="tab-info p-4 rounded-4">
+                                            <div class="tab-box d-flex flex-column rounded-4">
+                                                <div class="tab-num d-flex gap-2">
+                                                    <div
+                                                        class="rounded-circle d-flex justify-content-center align-items-center">
+                                                        1</div>
+                                                    <p>400g chicken thighs, sliced</p>
+                                                </div>
+                                                <div class="tab-num d-flex gap-2">
+                                                    <div
+                                                        class="rounded-circle d-flex justify-content-center align-items-center">
+                                                        2</div>
+                                                    <p>1/2 cup teriyaki sauce</p>
+                                                </div>
+                                                <div class="tab-num d-flex gap-2">
+                                                    <div
+                                                        class="rounded-circle d-flex justify-content-center align-items-center">
+                                                        3</div>
+                                                    <p>2 cups cooked rice</p>
+                                                </div>
+                                                <div class="tab-num d-flex gap-2">
+                                                    <div
+                                                        class="rounded-circle d-flex justify-content-center align-items-center">
+                                                        4</div>
+                                                    <p>1 broccoli head, florets</p>
+                                                </div>
+                                                <div class="tab-num d-flex gap-2">
+                                                    <div
+                                                        class="rounded-circle d-flex justify-content-center align-items-center">
+                                                        5</div>
+                                                    <p>1 carrot, julienned</p>
+                                                </div>
+                                                <div class="tab-num d-flex gap-2">
+                                                    <div
+                                                        class="rounded-circle d-flex justify-content-center align-items-center">
+                                                        6</div>
+                                                    <p>Sesame seeds</p>
+                                                </div>
+                                                <div class="tab-num d-flex gap-2">
+                                                    <div
+                                                        class="rounded-circle d-flex justify-content-center align-items-center">
+                                                        7</div>
+                                                    <p>Green onions, sliced</p>
+                                                </div>
+                                                <div class="tab-num d-flex gap-2">
+                                                    <div
+                                                        class="rounded-circle d-flex justify-content-center align-items-center">
+                                                        8</div>
+                                                    <p>1 tablespoon sesame oil</p>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <div id="instructions" class="tab-pane p-0">
+                                        <div>
+                                            <div class="d-flex flex-column rounded-4">
+                                                <div class="tab-num-2 d-flex gap-2 mb-4 align-items-center">
+                                                    <div
+                                                        class="rounded-4 d-flex justify-content-center align-items-center">
+                                                        1</div>
+                                                    <p>400g chicken thighs, sliced</p>
+                                                </div>
+                                                <div class="tab-num-2 d-flex gap-2 mb-4 align-items-center">
+                                                    <div
+                                                        class="rounded-4 d-flex justify-content-center align-items-center">
+                                                        2</div>
+                                                    <p>1/2 cup teriyaki sauce</p>
+                                                </div>
+                                                <div class="tab-num-2 d-flex gap-2 mb-4 align-items-center">
+                                                    <div
+                                                        class="rounded-4 d-flex justify-content-center align-items-center">
+                                                        3</div>
+                                                    <p>2 cups cooked rice</p>
+                                                </div>
+                                                <div class="tab-num-2 d-flex gap-2 mb-4 align-items-center">
+                                                    <div
+                                                        class="rounded-4 d-flex justify-content-center align-items-center">
+                                                        4</div>
+                                                    <p>1 broccoli head, florets</p>
+                                                </div>
+                                                <div class="tab-num-2 d-flex gap-2 mb-4 align-items-center">
+                                                    <div
+                                                        class="rounded-4 d-flex justify-content-center align-items-center">
+                                                        5</div>
+                                                    <p>1 carrot, julienned</p>
+                                                </div>
+                                                <div class="tab-num-2 d-flex gap-2 mb-4 align-items-center">
+                                                    <div
+                                                        class="rounded-4 d-flex justify-content-center align-items-center">
+                                                        6</div>
+                                                    <p>Sesame seeds</p>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <div id="nutrition" class="tab-pane container p-0">
+                                        <div class="row row-cols-1 row-cols-md-2 g-3">
+                                            <div class="col">
+                                                <div
+                                                    class="d-flex justify-content-between align-items-center p-3 bg-light-subtle rounded-3">
+                                                    <div class="d-flex align-items-center">
+                                                        <div
+                                                            class="food-icon food-icon-1 d-flex justify-content-center align-items-center">
+                                                            <i class="fa-solid fa-fire"
+                                                                style="color: rgb(245, 73, 0);"></i>
+                                                        </div>
+                                                        <span>Calories</span>
+                                                    </div>
+                                                    <span class="fs-5 text-dark fw-bold">540 kcal</span>
+                                                </div>
+                                            </div>
+                                            <div class="col">
+                                                <div
+                                                    class="d-flex justify-content-between align-items-center p-3 bg-light-subtle rounded-3">
+                                                    <div class="d-flex align-items-center">
+                                                        <div
+                                                            class="food-icon food-icon-2 d-flex justify-content-center align-items-center">
+                                                            <i class="fa-solid fa-dumbbell" style="color: #155dfc;"></i>
+                                                        </div>
+                                                        <span>Protein</span>
+                                                    </div>
+                                                    <span class="fs-5 text-dark fw-bold">42g</span>
+                                                </div>
+                                            </div>
+                                            <div class="col">
+                                                <div
+                                                    class="d-flex justify-content-between align-items-center p-3 bg-light-subtle rounded-3">
+                                                    <div class="d-flex align-items-center">
+                                                        <div
+                                                            class="food-icon food-icon-3 d-flex justify-content-center align-items-center">
+                                                            <i class="fa-solid fa-wheat-awn"
+                                                                style="color: #d08700;"></i>
+                                                        </div>
+                                                        <span>Carbohydrates</span>
+                                                    </div>
+                                                    <span class="fs-5 text-dark fw-bold">58g</span>
+                                                </div>
+                                            </div>
+                                            <div class="col">
+                                                <div
+                                                    class="d-flex justify-content-between align-items-center p-3 bg-light-subtle rounded-3">
+                                                    <div class="d-flex align-items-center">
+                                                        <div
+                                                            class="food-icon food-icon-4 d-flex justify-content-center align-items-center">
+                                                            <i class="fa-solid fa-droplet" style="color: #e7000b;"></i>
+                                                        </div>
+                                                        <span>Fat</span>
+                                                    </div>
+                                                    <span class="fs-5 text-dark fw-bold">14g</span>
+                                                </div>
+                                            </div>
+                                            <div class="col">
+                                                <div
+                                                    class="d-flex justify-content-between align-items-center p-3 bg-light-subtle rounded-3">
+                                                    <div class="d-flex align-items-center">
+                                                        <div
+                                                            class="food-icon food-icon-5 d-flex justify-content-center align-items-center">
+                                                            <i class="fa-solid fa-seedling" style="color: #00a63e;"></i>
+                                                        </div>
+                                                        <span>Fiber</span>
+                                                    </div>
+                                                    <span class="fs-5 text-dark fw-bold">4g</span>
+                                                </div>
+                                            </div>
+                                            <div class="col">
+                                                <div
+                                                    class="d-flex justify-content-between align-items-center p-3 bg-light-subtle rounded-3">
+                                                    <div class="d-flex align-items-center">
+                                                        <div
+                                                            class="food-icon food-icon-6 d-flex justify-content-center align-items-center">
+                                                            <i class="fa-solid fa-cube" style="color: #e60076;"></i>
+                                                        </div>
+                                                        <span>Sodium</span>
+                                                    </div>
+                                                    <span class="fs-5 text-dark fw-bold">1240mg</span>
+                                                </div>
+                                            </div>
+
+                                        </div>
+                                    </div>
+                                    <div id="tips" class="tab-pane">
+                                        <div class="d-flex flex-column gap-3">
+                                            <div class="tab-4-box p-3 d-flex align-items-center">
+                                                <div
+                                                    class="tab-4-icon d-flex justify-content-center align-items-center rounded-circle">
+                                                    <i class="fa-solid fa-check" style="color: rgb(255, 255, 255);"></i>
+                                                </div>
+                                                <p>Use chicken thighs for juicier meat</p>
+                                            </div>
+                                            <div class="tab-4-box p-3 d-flex align-items-center">
+                                                <div
+                                                    class="tab-4-icon d-flex justify-content-center align-items-center rounded-circle">
+                                                    <i class="fa-solid fa-check" style="color: rgb(255, 255, 255);"></i>
+                                                </div>
+                                                <p>Make homemade teriyaki sauce for better flavor control</p>
+                                            </div>
+                                            <div class="tab-4-box p-3 d-flex align-items-center">
+                                                <div
+                                                    class="tab-4-icon d-flex justify-content-center align-items-center rounded-circle">
+                                                    <i class="fa-solid fa-check" style="color: rgb(255, 255, 255);"></i>
+                                                </div>
+                                                <p>Add edamame for extra protein</p>
+                                            </div>
+                                            <div class="tab-4-box p-3 d-flex align-items-center">
+                                                <div
+                                                    class="tab-4-icon d-flex justify-content-center align-items-center rounded-circle">
+                                                    <i class="fa-solid fa-check" style="color: rgb(255, 255, 255);"></i>
+                                                </div>
+                                                <p>Meal prep by cooking rice and chicken ahead</p>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="pt-4">
+                                <button
+                                    class="randomize d-flex justify-content-center align-items-center text-light border-0"
+                                    onclick="randomBtn()">
+                                    <i class="fa-solid fa-arrows-rotate me-2" style="color: rgb(255, 255, 255);"></i>
+                                    <span>Try Another Recipe</span>
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+    </section>
+
+    <!-- The End -->
+    <script src="./js/main.js"></script>
+    <script src="./js/bootstrap.bundle.min.js"></script>
+    <script src="./js/all.min.js"></script>
+</body>
+
+</html>

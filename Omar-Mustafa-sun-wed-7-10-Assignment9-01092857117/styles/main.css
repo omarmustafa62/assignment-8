@@ -1,0 +1,386 @@
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: "Roboto", sans-serif;
+}
+
+.max-w {
+    max-width: 80rem !important;
+    margin-inline: auto !important;
+}
+
+:root {
+    --main-color: #F54900;
+    --dark-color: #101828;
+    --light-color: white;
+    --head-color: #1d293d;
+    --gray-800-color: #1e2939;
+    --gray-600-color: #4a5565;
+    --p-color: #6a7282;
+    --red-color: #ff3150;
+    --green-color: #008236;
+    --yellow-color: #ffc400;
+    --section-color: #eff7fa;
+}
+
+/* Start Navbar */
+/* part 1  */
+.navbar {
+    background-color: white;
+    box-shadow: 2px 0 5px gray;
+    box-shadow: 0 3px 5px rgba(0, 0, 0, 0.149);
+}
+
+.nav-icon {
+    width: 48px;
+    height: 48px;
+    background-image: linear-gradient(135deg, #FF5E00, #FD3B2E);
+    box-shadow: 0 3px 5px 1px rgb(229, 229, 229);
+    margin-inline-end: 12px;
+}
+
+
+.navbar-nav svg {
+    font-size: 20px;
+}
+
+.nav-right {
+    transition: all 0.3s ease;
+    cursor: pointer;
+}
+
+.nav-right span {
+    font-size: 15px;
+    font-weight: 400;
+    color: rgb(74, 85, 101);
+    transition: all 0.3s ease;
+}
+
+.nav-right:hover svg,
+.nav-right:hover span {
+    color: #F54900 !important;
+}
+
+.navbar-toggler {
+    color: white;
+}
+
+.navbar-toggler svg {
+    transition: all 0.3s ease;
+}
+
+.navbar-toggler:hover svg {
+    color: #F54900 !important;
+}
+
+/* End Navbar */
+
+/* section-1 start  */
+.parent-1 {
+    background-color: #FCF9E7;
+}
+
+.content {
+    padding-inline: 24px;
+    padding-block: 32px 64px;
+}
+
+.content>.container {
+    border: 2px solid #fdebfe;
+}
+
+.content>.container {
+    border-radius: 24px;
+    box-shadow: 0 20px 25px -5px #0000001a;
+    height: 750px;
+}
+
+.content-baby::-webkit-scrollbar {
+    width: 10px;
+}
+
+.content-baby::-webkit-scrollbar-thumb {
+    background: #FFdbd2;
+    transition: all 0.3s ease;
+    border-radius: 20px;
+}
+
+.content-baby::-webkit-scrollbar-thumb:hover {
+    background-color: #96290e8c;
+}
+
+.reviews {
+    top: 24px;
+    left: 24px;
+}
+
+.reviews span:last-child {
+    font-size: 14px;
+    font-weight: 400;
+    color: var(--p-color);
+}
+
+.food-desc {
+    bottom: 24px;
+    left: 24px;
+    right: 24px;
+}
+
+.food-desc span:nth-child(2) {
+    font-size: 14px;
+    font-weight: 400;
+    color: var(--p-color);
+}
+
+.food-desc span:last-child {
+    font-size: 16px;
+    font-weight: 700;
+    color: var(--dark-color);
+}
+
+/* right col */
+
+.content-baby {
+    padding: 40px;
+    background-color: white;
+    scrollbar-color: #ffd8d3;
+}
+
+.content-baby ::-webkit-scrollbar:hover {
+    scrollbar-color: #fe886a4d;
+}
+
+.food-head div span:first-child {
+    padding: 4px 12px;
+    background-color: #DBFCE7;
+    font-size: 12px;
+    font-weight: 600;
+    color: #008236;
+}
+
+.food-head div span:last-child {
+    padding: 4px 12px;
+    background-color: #DBEAFE;
+    font-size: 12px;
+    font-weight: 600;
+    color: #1447e6;
+}
+
+.food-head h2 {
+    font-size: 36px;
+    font-weight: 700;
+    line-height: 40px;
+    color: var(--dark-color);
+    margin-top: 12px;
+    margin-bottom: 0;
+}
+
+.food-head p {
+    font-size: 18px;
+    font-weight: 400;
+    line-height: 28px;
+    color: var(--gray-600-color);
+    margin-top: 8px;
+    margin-bottom: 0;
+}
+
+.head-icon {
+    width: 48px;
+    height: 48px;
+    background-color: #FFEDD4;
+    border-radius: 12px;
+    transition: all 0.3s ease;
+}
+
+.head-icon:hover {
+    background-color: #FFD6A7;
+}
+
+.warning-sign {
+    background-color: #FEF2F2;
+    gap: 12px;
+}
+
+.warning-sign h3 {
+    color: #9f0712;
+    font-size: 16px;
+    font-weight: 600;
+    line-height: 24px;
+    margin-block-end: 0;
+}
+
+.warning-sign p {
+    color: #e7000b;
+    font-size: 14px;
+    font-weight: 400;
+    line-height: 20px;
+    margin-block-end: 0;
+}
+
+/* nav & tabs */
+
+
+.service-nav {
+    color: var(--gray-600-color);
+    padding: 10px 20px;
+    font-size: 16px;
+    font-weight: 600;
+    line-height: 28px;
+}
+
+
+.service-nav svg {
+    font-size: 16px;
+    line-height: 28px;
+    margin: 0;
+}
+
+.service-nav.active,
+.service-nav:focus {
+    color: var(--main-color);
+    background-color: #F9FAFB;
+    border-bottom: 2px solid var(--main-color);
+
+}
+
+.service-nav:hover {
+    color: var(--gray-800-color);
+}
+
+.services-links {
+    margin-block-end: 24px;
+}
+
+.tab-content {
+    height: 350px;
+    margin-block-end: 32px;
+}
+
+.tab-content::-webkit-scrollbar {
+    width: 6px;
+}
+
+.tab-content::-webkit-scrollbar-track {
+    background: #f1f1f1;
+}
+
+.tab-content::-webkit-scrollbar-thumb {
+    background: #FFdbd2;
+    border-radius: 20px;
+}
+
+.tab-info {
+    background-color: #FFF9EC;
+}
+
+.tab-box {
+    gap: 12px;
+}
+
+.tab-num div {
+    color: white;
+    font-size: 12px;
+    font-weight: 700;
+    width: 24px;
+    height: 24px;
+    background-color: #FF6900;
+}
+
+.tab-num p {
+    font-size: 16px;
+    font-weight: 400;
+    color: #364153;
+    margin-bottom: 0;
+}
+
+.tab-num-2 div {
+    color: white;
+    font-size: 20px;
+    font-weight: 700;
+    width: 48px;
+    height: 48px;
+    background-color: #FF6900;
+}
+
+.tab-num-2 p {
+    font-size: 16px;
+    font-weight: 400;
+    color: #364153;
+    margin-bottom: 0;
+}
+
+.food-icon {
+    border-radius: 8px;
+    width: 48px;
+    height: 48px;
+    margin-inline-end: 12px;
+}
+
+.food-icon+span {
+    font-size: 16px;
+    font-weight: 500;
+    color: #364153;
+}
+
+.food-icon-1 {
+    background-color: #ffedd4;
+}
+
+.food-icon-2 {
+    background-color: #DBEAFE;
+}
+
+.food-icon-3 {
+    background-color: #FEF9C2;
+}
+
+.food-icon-4 {
+    background-color: #FFE2E2;
+}
+
+.food-icon-5 {
+    background-color: #DBFCE7;
+}
+
+.food-icon-6 {
+    background-color: #FCE7F3;
+}
+
+.tab-4-box {
+    border-radius: 12px;
+    border-left: 4px solid #FFB900;
+    background-color: #FFFBEB;
+}
+
+.tab-4-box p {
+    font-size: 16px;
+    font-weight: 400;
+    color: #364153;
+    margin-bottom: 0;
+}
+
+.tab-4-icon {
+    width: 20px;
+    height: 20px;
+    background-color: #E17100;
+    font-size: 10px;
+    margin-inline-end: 12px;
+}
+
+.randomize {
+    padding: 12px 24px;
+    background-image: linear-gradient(90deg, #FF6600, #FB2F35);
+    border-radius: 12px;
+    transition: all 0.3s ease;
+
+}
+
+.randomize:hover {
+    transform: scale(1.05);
+    background-image: linear-gradient(90deg, #F44600, #E70008);
+}
+
+/* section-1 end  */
+/* The End */
