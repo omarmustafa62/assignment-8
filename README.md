@@ -1,26 +1,31 @@
-# What's For Dinner – Recipe App
+# What's For Dinner — Recipe Discovery App
 
-A recipe and meal-inspiration interface that helps users discover meal ideas and view recipe details.
+A JavaScript recipe discovery interface that helps users browse a collection of meals and explore recipe details, ingredients, preparation steps, and nutrition-related information.
 
-## Features
-- Meal inspiration interface
-- Recipe detail presentation
-- Preparation and cooking information
-- Saved/recent recipe navigation UI
-- Responsive layout
+## Highlights
+- Preloaded recipe collection
+- Recipe browsing and detail presentation
+- Ingredient lists and cooking instructions
+- Preparation time, cooking time, servings, and difficulty information
+- Food imagery and responsive layout
 
 ## Built With
 - HTML5
 - CSS3
-- Bootstrap
-- JavaScript
+- Bootstrap 5
+- Vanilla JavaScript
 
 ## Run Locally
-1. Clone this repository.
-2. Open `Whats-For-Dinner-Recipe-App/index.html` in your browser.
+Clone the repository, then open `Whats-For-Dinner-Recipe-App/index.html` in a browser.
 
 ## Project Structure
-The website source is inside `Whats-For-Dinner-Recipe-App/`, with images, stylesheets, scripts, and fonts organized in subdirectories.
+- `Whats-For-Dinner-Recipe-App/index.html` — page markup
+- `Whats-For-Dinner-Recipe-App/styles/` — Bootstrap, custom, and responsive styles
+- `Whats-For-Dinner-Recipe-App/js/main.js` — recipe data and frontend interactions
+- `Whats-For-Dinner-Recipe-App/Images/` — image assets
+- `Whats-For-Dinner-Recipe-App/assets/` — local fonts
+- `Whats-For-Dinner-Recipe-App/webfonts/` — icon fonts
 
----
+> Recipe content is currently provided by local JavaScript data; this version does not fetch recipes from a live API or include a backend.
+
 Created by **Omar Mustafa**.
